@@ -3,55 +3,40 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Profile Card</title>
+  <title>lisitng</title>
   <style>
     body {
       font-family: Arial, sans-serif;
-      background: #f5f5f5;
+      background: #b4c872;
       padding: 20px;
       display: flex;
       justify-content: center;
     }
 
-    .card {
-      background: white;
+          
+    .like{
+      background: rgb(217, 116, 195);
       width: 300px;
       padding: 20px;
       border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      box-shadow: 0 4px 10px rgba(202, 134, 134, 0.1);
       text-align: center;
+      margin-top:40px;
     }
-    .like{
-       text-align:center; 
-       margin-top:40px;
-    }
-    #itemList {
-  list-style: none;
-  padding: 0;
-}
-
-   #itemList li {
-  margin: 5px 0;
-}
 
   </style>  
 
 </head>
 <body>
-<!--
- <div class="card">
-    <h2 id="personName"></h2>
-    <p id="personAge"></p>
-    <p id="personColor"></p>
-  </div>
--->
-  <div class="like">
+
+
+<div class="like">
   <h2>Things I Like</h2>
 
   <input id="itemInput" type="text" placeholder="Enter something..." />
-  <button onclick="addItem()">Add</button>
+  <button type="submit" onclick="addItem()">Add</button>
 
-  <ul id="itemList"></ul>
+  <ol id="itemList"></ol>
 </div>
 
   <script src="script.js"></script>
